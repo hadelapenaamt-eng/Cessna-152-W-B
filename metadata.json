@@ -1,0 +1,6 @@
+{
+  "name": "Cessna 152 Weight & Balance Simulator",
+  "description": "Interactive aircraft weight and balance engineering simulator for the Cessna 152 featuring real-time 3D/2D attitude physics, loading stations, and CG envelope analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
